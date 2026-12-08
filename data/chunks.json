@@ -1,0 +1,422 @@
+[
+  {
+    "id": "c01",
+    "text": "Employees receive 12 casual leaves per calendar year. Leave requests should be submitted through the HR portal.",
+    "source": "leave_policy.pdf",
+    "page": 4
+  },
+  {
+    "id": "c02",
+    "text": "The IT department provides laptop support from Monday to Friday.",
+    "source": "it_guide.pdf",
+    "page": 2
+  },
+  {
+    "id": "c03",
+    "text": "Annual performance reviews are conducted in December by department managers.",
+    "source": "performance_policy.pdf",
+    "page": 7
+  },
+  {
+    "id": "c04",
+    "text": "Employees may work remotely up to two days per week with manager approval.",
+    "source": "hybrid_work.pdf",
+    "page": 3
+  },
+  {
+    "id": "c05",
+    "text": "Travel expenses must be submitted within 30 days of the trip.",
+    "source": "travel_policy.pdf",
+    "page": 5
+  },
+  {
+    "id": "c06",
+    "text": "New employees complete onboarding during their first five working days.",
+    "source": "onboarding.pdf",
+    "page": 1
+  },
+  {
+    "id": "c07",
+    "text": "The finance team processes reimbursements every Friday.",
+    "source": "finance_faq.pdf",
+    "page": 2
+  },
+  {
+    "id": "c08",
+    "text": "Medical insurance enrollment is available during onboarding and open enrollment.",
+    "source": "benefits.pdf",
+    "page": 6
+  },
+  {
+    "id": "c09",
+    "text": "Managers approve overtime before the additional hours are worked.",
+    "source": "overtime_policy.pdf",
+    "page": 3
+  },
+  {
+    "id": "c10",
+    "text": "Password changes are required every 90 days under the security policy.",
+    "source": "security_policy.pdf",
+    "page": 8
+  },
+  {
+    "id": "c11",
+    "text": "Maternity leave is provided according to applicable law and company policy.",
+    "source": "leave_policy.pdf",
+    "page": 6
+  },
+  {
+    "id": "c12",
+    "text": "The office reception desk is open from 9 AM to 6 PM on working days.",
+    "source": "office_guide.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise13",
+    "text": "General company information reference note 13. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_13.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise14",
+    "text": "General company information reference note 14. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_14.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise15",
+    "text": "General company information reference note 15. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_15.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise16",
+    "text": "General company information reference note 16. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_16.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise17",
+    "text": "General company information reference note 17. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_17.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise18",
+    "text": "General company information reference note 18. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_18.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise19",
+    "text": "General company information reference note 19. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_19.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise20",
+    "text": "General company information reference note 20. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_20.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise21",
+    "text": "General company information reference note 21. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_21.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise22",
+    "text": "General company information reference note 22. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_22.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise23",
+    "text": "General company information reference note 23. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_23.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise24",
+    "text": "General company information reference note 24. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_24.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise25",
+    "text": "General company information reference note 25. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_25.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise26",
+    "text": "General company information reference note 26. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_26.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise27",
+    "text": "General company information reference note 27. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_27.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise28",
+    "text": "General company information reference note 28. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_28.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise29",
+    "text": "General company information reference note 29. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_29.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise30",
+    "text": "General company information reference note 30. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_30.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise31",
+    "text": "General company information reference note 31. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_31.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise32",
+    "text": "General company information reference note 32. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_32.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise33",
+    "text": "General company information reference note 33. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_33.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise34",
+    "text": "General company information reference note 34. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_34.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise35",
+    "text": "General company information reference note 35. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_35.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise36",
+    "text": "General company information reference note 36. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_36.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise37",
+    "text": "General company information reference note 37. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_37.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise38",
+    "text": "General company information reference note 38. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_38.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise39",
+    "text": "General company information reference note 39. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_39.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise40",
+    "text": "General company information reference note 40. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_40.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise41",
+    "text": "General company information reference note 41. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_41.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise42",
+    "text": "General company information reference note 42. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_42.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise43",
+    "text": "General company information reference note 43. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_43.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise44",
+    "text": "General company information reference note 44. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_44.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise45",
+    "text": "General company information reference note 45. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_45.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise46",
+    "text": "General company information reference note 46. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_46.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise47",
+    "text": "General company information reference note 47. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_47.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise48",
+    "text": "General company information reference note 48. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_48.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise49",
+    "text": "General company information reference note 49. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_49.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise50",
+    "text": "General company information reference note 50. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_50.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise51",
+    "text": "General company information reference note 51. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_51.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise52",
+    "text": "General company information reference note 52. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_52.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise53",
+    "text": "General company information reference note 53. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_53.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise54",
+    "text": "General company information reference note 54. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_54.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise55",
+    "text": "General company information reference note 55. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_55.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise56",
+    "text": "General company information reference note 56. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_56.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise57",
+    "text": "General company information reference note 57. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_57.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise58",
+    "text": "General company information reference note 58. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_58.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise59",
+    "text": "General company information reference note 59. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_59.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise60",
+    "text": "General company information reference note 60. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_60.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise61",
+    "text": "General company information reference note 61. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_61.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise62",
+    "text": "General company information reference note 62. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_62.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise63",
+    "text": "General company information reference note 63. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_63.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise64",
+    "text": "General company information reference note 64. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_64.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise65",
+    "text": "General company information reference note 65. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_65.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise66",
+    "text": "General company information reference note 66. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_66.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise67",
+    "text": "General company information reference note 67. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_67.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise68",
+    "text": "General company information reference note 68. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_68.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise69",
+    "text": "General company information reference note 69. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_69.pdf",
+    "page": 1
+  },
+  {
+    "id": "noise70",
+    "text": "General company information reference note 70. This document describes routine office administration and general workplace procedures.",
+    "source": "general_note_70.pdf",
+    "page": 1
+  }
+]

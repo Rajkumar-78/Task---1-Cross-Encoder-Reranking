@@ -1,0 +1,14 @@
+[
+{"question":"How many casual leaves are available each year?","correct_chunk_id":"c01"},
+{"question":"When should travel expenses be submitted?","correct_chunk_id":"c05"},
+{"question":"How often are performance reviews conducted?","correct_chunk_id":"c03"},
+{"question":"How many days can employees work remotely?","correct_chunk_id":"c04"},
+{"question":"When is IT laptop support available?","correct_chunk_id":"c02"},
+{"question":"How long is the onboarding period?","correct_chunk_id":"c06"},
+{"question":"When are reimbursements processed?","correct_chunk_id":"c07"},
+{"question":"When can employees enroll in medical insurance?","correct_chunk_id":"c08"},
+{"question":"Who approves overtime?","correct_chunk_id":"c09"},
+{"question":"How frequently must passwords be changed?","correct_chunk_id":"c10"},
+{"question":"What is the maternity leave policy?","correct_chunk_id":"c11"},
+{"question":"What are reception desk working hours?","correct_chunk_id":"c12"}
+]
